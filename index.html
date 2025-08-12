@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cartão de Versosita Digital - VersoTech</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+      height: 100%;
+      font-family: 'Arial', sans-serif;
+      background-color: #003366;
+      position: relative;
+      overflow-x: hidden;
+    }
+    /* Marca d’água no fundo */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 400px;
+      height: 400px;
+      background-image: url('https://i.imgur.com/NHsmHIx.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      opacity: 0.08;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* Container central */
+    .container {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background-color: #001f33;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    /* Cabeçalho com fundo branco */
+    .card-header {
+      background-color: white;
+      padding: 30px 0 20px;
+      display: flex;
+      justify-content: center;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+    .card-header img {
+      width: 120px;
+      height: auto;
+      object-fit: contain;
+    }
+    /* Corpo principal */
+    .card-body {
+      padding: 30px 40px 40px;
+      color: white;
+      text-align: center;
+    }
+    .card-body h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      line-height: 1.1;
+    }
+    .card-body p {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+    /* Seção de contatos com fundo branco */
+    .contact-section {
+      background-color: white;
+      padding: 30px 40px;
+      color: #003366;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      text-align: center;
+    }
+    .contact-section p {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      word-break: break-word;
+    }
+    .contact-section a {
+      color: #003366;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .contact-section a:hover {
+      text-decoration: underline;
+    }
+    /* Responsivo */
+    @media (max-width: 480px) {
+      .card {
+        max-width: 100%;
+      }
+      .card-header img {
+        width: 100px;
+      }
+      .card-body {
+        padding: 25px 25px 30px;
+      }
+      .card-body h2 {
+        font-size: 1.8rem;
+      }
+      .card-body p {
+        font-size: 1rem;
+      }
+      .contact-section {
+        padding: 25px 25px;
+      }
+      .contact-section p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" role="main" aria-label="Cartão de visita digital VersoTech">
+      <header class="card-header">
+        <img src="https://i.imgur.com/P1R3fZ7.png" alt="Logo VersoTech" />
+      </header>
+      <section class="card-body">
+        <h2>Nome Completo</h2>
+        <p>Cargo</p>
+        <p>VersoTech</p>
+      </section>
+      <section class="contact-section">
+        <p>📞 (00) 00000-0000</p>
+        <p>✉️ <a href="mailto:email@versotech.com.br">email@versotech.com.br</a></p>
+        <p>🌐 <a href="https://www.versotech.com.br" target="_blank" rel="noopener noreferrer">www.versotech.com.br</a></p>
+        <p><a href="https://www.linkedin.com/in/nome-completo" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
